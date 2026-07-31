@@ -9,6 +9,9 @@ export const metadata = {
     "府中市住吉町、中河原駅近くの「府中BAR 3D」公式案内。住所、電話番号、営業時間、アクセス、Instagramをご案内します。",
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
+  verification: {
+    google: "ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM",
+  },
   openGraph: {
     title: "府中BAR 3D｜中河原駅近くのバー",
     description: "2026年6月に府中市住吉町でオープンした、中河原駅近くのバー。",
