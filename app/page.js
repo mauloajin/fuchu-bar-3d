@@ -97,16 +97,16 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero">
+        <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="府中BAR 3Dの店舗写真" width="1179" height="1149" fetchPriority="high" />
           <div className="heroGlow" />
           <p className="eyebrow">NAKAGAWARA · FUCHU · TOKYO</p>
-          <h1><span>府中BAR</span><strong>3D</strong></h1>
+          <h1><small>中河原</small>府中BAR 3D<small>FUCHU BAR 3D</small></h1>
           <p className="lead">中河原の夜に、<br />気軽な一杯を。</p>
           <p className="heroCopy">2026年6月、府中市住吉町にオープン。京王線・中河原駅近くのバーです。</p>
           <div className="actions">
             <a className="primary" href={mapUrl} target="_blank" rel="noopener noreferrer">Googleマップで見る</a>
             <a className="secondary" href={instagramUrl} target="_blank" rel="noopener noreferrer">Instagram</a>
-          </div>
+          <a className="secondary" href="tel:08055054044">電話する</a></div>
           <div className="scrollMark">SCROLL</div>
         </section>
 
@@ -119,7 +119,7 @@ export default function Home() {
             <p>府中BAR 3Dは、東京都府中市住吉町、中河原駅近くにあるバーです。仕事帰りの一杯、友人との飲み会の続き、一人で過ごす夜など、さまざまな場面で立ち寄れるお店として2026年6月にオープンしました。</p>
             <p>営業開始は19:00。最新の営業予定やお知らせは、公式Instagramでご確認いただけます。</p>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="府中BAR 3Dの料理・店内写真" width="1179" height="1126" loading="lazy" /><figcaption>府中BAR 3D</figcaption></figure>
 
         <section id="info" className="section dark">
           <p className="kicker">INFORMATION</p>
@@ -147,14 +147,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="faq" className="section">
-          <p className="kicker">FAQ</p>
-          <h2>よくあるご質問</h2>
-          <div className="faqList">
-            {faqs.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
-          </div>
-        </section>
-
         <section id="english" className="section english">
           <p className="kicker">ENGLISH GUIDE</p>
           <h2>Fuchu BAR 3D</h2>
@@ -170,6 +162,14 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="faq" className="section">
+          <p className="kicker">FAQ</p>
+          <h2>よくあるご質問</h2>
+          <div className="faqList">
+            {faqs.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
+          </div>
+        </section>
+
         <section className="section searches">
           <details>
             <summary>関連する検索語 / Related searches</summary>
@@ -177,7 +177,7 @@ export default function Home() {
             <div className="tags" lang="en">{enTerms.map((x) => <span key={x}>{x}</span>)}</div>
           </details>
         </section>
-      </main>
+      <section className="refreshClosing"><p>府中BAR 3D</p><h2>ご来店の前に。</h2><div><a href="tel:08055054044">080-5505-4044</a></div></section></main>
 
       <footer>
         <a className="footerLogo" href="#top">3D</a>
