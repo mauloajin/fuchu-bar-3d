@@ -1,8 +1,9 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://fuchu-bar-3d.vercel.app";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: "府中BAR 3D｜中河原駅近くのバー",
   description:
@@ -30,3 +31,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"府中BAR 3D", openGraph:{...originalMetadata.openGraph,title:"府中BAR 3D"},twitter:{...originalMetadata.twitter,title:"府中BAR 3D"}};

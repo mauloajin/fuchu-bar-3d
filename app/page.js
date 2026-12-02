@@ -90,7 +90,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(businessLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <header className="header">
-        <a className="brand" href="#top" aria-label="府中BAR 3D トップ">3D</a>
+        <a className="brand google-store-brand" href="#top" aria-label="府中BAR 3D トップ">{"府中BAR 3D"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#about">特徴</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#faq">FAQ</a><a href="#english">English</a>
         </nav>
@@ -100,7 +100,7 @@ export default function Home() {
         <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="府中BAR 3Dの店舗写真" width="1179" height="1149" fetchPriority="high" />
           <div className="heroGlow" />
           <p className="eyebrow">NAKAGAWARA · FUCHU · TOKYO</p>
-          <h1><small>中河原</small>府中BAR 3D<small>FUCHU BAR 3D</small></h1>
+          <h1 className="google-store-title">{"府中BAR 3D"}</h1>
           <p className="lead">中河原の夜に、<br />気軽な一杯を。</p>
           <p className="heroCopy">2026年6月、府中市住吉町にオープン。京王線・中河原駅近くのバーです。</p>
           <div className="actions">
@@ -125,7 +125,7 @@ export default function Home() {
           <p className="kicker">INFORMATION</p>
           <h2>店舗情報</h2>
           <dl className="infoGrid">
-            <div><dt>店名</dt><dd>府中BAR 3D</dd></div>
+            <div><dt>店名</dt><dd>{"府中BAR 3D"}</dd></div>
             <div><dt>業態</dt><dd>バー</dd></div>
             <div><dt>住所</dt><dd>{address}</dd></div>
             <div><dt>電話</dt><dd><a href="tel:08055054044">080-5505-4044</a></dd></div>
@@ -180,7 +180,7 @@ export default function Home() {
       <section className="refreshClosing"><p>府中BAR 3D</p><h2>ご来店の前に。</h2><div><a href="tel:08055054044">080-5505-4044</a></div></section></main>
 
       <footer>
-        <a className="footerLogo" href="#top">3D</a>
+        <a className="footerLogo google-store-brand" href="#top">{"府中BAR 3D"}</a>
         <div><b>府中BAR 3D</b><p>{address}</p><p><a href="tel:08055054044">080-5505-4044</a></p></div>
         <div className="footerLinks"><a href={mapUrl} target="_blank" rel="noopener noreferrer">Google Maps</a><a href={instagramUrl} target="_blank" rel="noopener noreferrer">Instagram</a></div>
         <small>© 2026 府中BAR 3D</small>
